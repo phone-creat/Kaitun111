@@ -1,0 +1,60 @@
+repeat wait() until game:IsLoaded()
+getgenv().LoadUi = true
+getgenv().LowGpu = false -- Fps Boost
+getgenv().Premium = false -- if false for free but true for premium and need key
+getgenv().Key = "" -- Your Key
+getgenv().Team = "Pirates" -- Marines
+getgenv().Mode = "M1 Fruit" -- Normal But Config In Discord ( discord.gg/vxezehub )
+getgenv().Studio = {
+    ["Player Setting"] = {
+        ["Camera Lock"] = true,
+        ["Custom Pos Y"] = {["Enabled"] = true, ["Pos Y"] = 5000},
+        ["Health Setting"] = {40, 50}, -- 40-50% Heath (100% Max Health)
+        ["Set Bounty"] = {["Min"] = 0, ["Max"] = 30000000},
+        ["Spam Dash"] = true,
+        ["Your Fruit"] = "" -- Your Fruit Have M1 or Auto Check
+    },
+    ["Target Setting"] = {
+        ["Destroy Ken Target"] = false, -- if target max ken with Destroy
+        ["Hunter Method"] = {
+            ["Dogde Skill Target"] = true, -- 50% Dodge
+            ["Use Move Predict"] = true
+        }
+    }
+}
+getgenv().Webhook = {
+    ["Enable"] = false, -- true if u want used webhook discord
+    ["Url"] = "" -- Url
+}
+getgenv().HunterGui = {
+    ["Hide_Gui"] = false,
+    ["Setting"] = {
+        ["Gui"] = {
+            ["Background_Image"] = "rbxassetid://74935881245162",
+            ["Character_Image"] = "rbxassetid://97014674418194",
+            ["Character_Icon"] = "rbxassetid://85871086645649",
+            ["Title_Color"] = Color3.fromRGB(138, 43, 226),
+            ["Title_Stroke_Color"] = Color3.fromRGB(0, 0, 0),
+            ["Frame_Stroke_Color"] = Color3.fromRGB(138, 43, 226),
+            ["Skip_Button"] = {
+                ["Background_Color"] = Color3.fromRGB(50, 100, 150),
+                ["Stroke_Color"] = Color3.fromRGB(138, 43, 226),
+                ["Text_Color"] = Color3.fromRGB(138, 43, 226),
+                ["Image"] = "rbxassetid://71808599923559"
+            },
+            ["Server_Button"] = {
+                ["Background_Color"] = Color3.fromRGB(150, 100, 50),
+                ["Stroke_Color"] = Color3.fromRGB(138, 43, 226),
+                ["Text_Color"] = Color3.fromRGB(138, 43, 226),
+                ["Image"] = "rbxassetid://105083118130319"
+            },
+            ["ResetBounty_Button"] = {
+                ["Background_Color"] = Color3.fromRGB(150, 50, 50),
+                ["Stroke_Color"] = Color3.fromRGB(138, 43, 226),
+                ["Text_Color"] = Color3.fromRGB(138, 43, 226),
+                ["Image"] = "rbxassetid://108750959185203"
+            }
+        }
+    }
+}
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Dex-Bear/VxezeHubLoader/refs/heads/main/BF-HunterBounty.lua"))() 
